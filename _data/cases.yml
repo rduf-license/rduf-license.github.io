@@ -142,20 +142,6 @@
 - id: articles
   name: 論文・記事・講演資料
   items:
-    - org: 青木学聡
-      title: オープンサイエンスを支える研究データ基盤：1．オープンサイエンスと研究データ管理の動向（情報処理, 2021, 62(5)）
-      date: 2021年
-      where: 参考文献として言及
-      url: http://doi.org/10.20729/00210585
-      weak: true
-      added: "2025-02"
-    - org: 花﨑佳代子, 松村友花
-      title: 震災文庫25年間の歩みと今後の課題（大学図書館研究, 2021, 117）
-      date: 2021年
-      where: 大学図書館における情報の公開可否判断の重要性に関する文脈で言及
-      url: https://doi.org/10.20722/jcul.2106
-      weak: true
-      added: "2025-02"
     - org: 科学技術振興機構（JST）
       title: J-Stage Dataでの研究データ公開を推進するための取組み（J-STAGE NEWS, No.48）
       date: 2022年
